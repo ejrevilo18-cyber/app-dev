@@ -1,13 +1,13 @@
 # app-dev
 My first repository 
-# 🐉 *Game of Thrones*
+#  *Game of Thrones*
 
 **Game of Thrones** is one of my favorite series!  
 It’s a fantasy drama based on *A Song of Ice and Fire* novels by **George R.R. Martin**.
 
 ---
 
-## 🌍 Setting
+##  Setting
 The story takes place in the fictional continents of:
 - **Westeros**
 - **Essos**
@@ -19,7 +19,7 @@ These lands are full of:
 
 ---
 
-### ⚔️ Main Houses
+###  Main Houses
 Some of the most powerful families include:
 - **House Stark** — “*Winter is Coming*” ❄️  
 - **House Lannister** — “*Hear Me Roar!*” 🦁  
@@ -32,7 +32,7 @@ Some of the most powerful families include:
 
 ---
 
-#### 🧠 What I Like About It
+####  What I Like About It
 - The unpredictable storylines  
 - Strong character development  
 - Beautiful cinematography  
@@ -41,13 +41,13 @@ Some of the most powerful families include:
 ---
 
 **Favorite Characters:**  
-- 🐺 Jon Snow  
-- 🐉 Daenerys Targaryen  
-- 🦁 Tyrion Lannister  
+-  Jon Snow  
+-  Daenerys Targaryen  
+-  Tyrion Lannister  
 
 ---
 
-### 📺 Fun Fact
+###  Fun Fact
 The show ran for **8 seasons** (2011–2019)  
 and became one of the most-watched TV series in the world.
 
